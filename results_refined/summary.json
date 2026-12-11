@@ -1,0 +1,331 @@
+{
+  "metrics": [
+    {
+      "suite": "main",
+      "kind": "expert",
+      "demos": 0,
+      "n_cases": 100,
+      "runs": 1,
+      "total_trials": 100,
+      "success_pct": 100.0,
+      "success_by_seed_pct": [
+        100.0
+      ],
+      "success_sd_pct": null,
+      "final_error_cm": 0.5012827521058768,
+      "final_error_sd_cm": null,
+      "time_success_s": 2.0220000000000002,
+      "collision_pct": 0.0,
+      "outcomes": {
+        "success": 100
+      }
+    },
+    {
+      "suite": "main",
+      "kind": "linear",
+      "demos": 350,
+      "n_cases": 100,
+      "runs": 1,
+      "total_trials": 100,
+      "success_pct": 41.0,
+      "success_by_seed_pct": [
+        41.0
+      ],
+      "success_sd_pct": null,
+      "final_error_cm": 3.1347075898124,
+      "final_error_sd_cm": null,
+      "time_success_s": 2.648780487804878,
+      "collision_pct": 0.0,
+      "outcomes": {
+        "timeout": 59,
+        "success": 41
+      }
+    },
+    {
+      "suite": "main",
+      "kind": "linear_mask",
+      "demos": 350,
+      "n_cases": 100,
+      "runs": 1,
+      "total_trials": 100,
+      "success_pct": 23.0,
+      "success_by_seed_pct": [
+        23.0
+      ],
+      "success_sd_pct": null,
+      "final_error_cm": 8.780906831344542,
+      "final_error_sd_cm": null,
+      "time_success_s": 3.043478260869566,
+      "collision_pct": 0.0,
+      "outcomes": {
+        "timeout": 77,
+        "success": 23
+      }
+    },
+    {
+      "suite": "main",
+      "kind": "mlp",
+      "demos": 50,
+      "n_cases": 100,
+      "runs": 5,
+      "total_trials": 500,
+      "success_pct": 64.6,
+      "success_by_seed_pct": [
+        73.0,
+        61.0,
+        66.0,
+        68.0,
+        55.00000000000001
+      ],
+      "success_sd_pct": 6.877499545619758,
+      "final_error_cm": 1.9789898929118153,
+      "final_error_sd_cm": 0.16941581723208024,
+      "time_success_s": 2.522798938046934,
+      "collision_pct": 0.0,
+      "outcomes": {
+        "timeout": 177,
+        "success": 323
+      }
+    },
+    {
+      "suite": "main",
+      "kind": "mlp",
+      "demos": 150,
+      "n_cases": 100,
+      "runs": 5,
+      "total_trials": 500,
+      "success_pct": 95.8,
+      "success_by_seed_pct": [
+        97.0,
+        90.0,
+        97.0,
+        97.0,
+        98.0
+      ],
+      "success_sd_pct": 3.271085446759225,
+      "final_error_cm": 1.0675842816480554,
+      "final_error_sd_cm": 0.12232040005562697,
+      "time_success_s": 2.2269714098697904,
+      "collision_pct": 0.0,
+      "outcomes": {
+        "success": 479,
+        "timeout": 21
+      }
+    },
+    {
+      "suite": "main",
+      "kind": "mlp",
+      "demos": 350,
+      "n_cases": 100,
+      "runs": 5,
+      "total_trials": 500,
+      "success_pct": 99.4,
+      "success_by_seed_pct": [
+        99.0,
+        99.0,
+        100.0,
+        100.0,
+        99.0
+      ],
+      "success_sd_pct": 0.5477225575051661,
+      "final_error_cm": 0.7449817615217651,
+      "final_error_sd_cm": 0.06400944822721949,
+      "time_success_s": 2.0749333333333335,
+      "collision_pct": 0.0,
+      "outcomes": {
+        "success": 497,
+        "timeout": 3
+      }
+    },
+    {
+      "suite": "main",
+      "kind": "raw_mlp",
+      "demos": 350,
+      "n_cases": 100,
+      "runs": 5,
+      "total_trials": 500,
+      "success_pct": 0.0,
+      "success_by_seed_pct": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "success_sd_pct": 0.0,
+      "final_error_cm": 38.70010420139432,
+      "final_error_sd_cm": 4.734765915628692,
+      "time_success_s": null,
+      "collision_pct": 38.6,
+      "outcomes": {
+        "collision": 193,
+        "joint_limit": 213,
+        "timeout": 94
+      }
+    },
+    {
+      "suite": "ood",
+      "kind": "expert",
+      "demos": 0,
+      "n_cases": 50,
+      "runs": 1,
+      "total_trials": 50,
+      "success_pct": 100.0,
+      "success_by_seed_pct": [
+        100.0
+      ],
+      "success_sd_pct": null,
+      "final_error_cm": 0.5057637860516045,
+      "final_error_sd_cm": null,
+      "time_success_s": 2.232,
+      "collision_pct": 0.0,
+      "outcomes": {
+        "success": 50
+      }
+    },
+    {
+      "suite": "ood",
+      "kind": "linear",
+      "demos": 350,
+      "n_cases": 50,
+      "runs": 1,
+      "total_trials": 50,
+      "success_pct": 14.000000000000002,
+      "success_by_seed_pct": [
+        14.000000000000002
+      ],
+      "success_sd_pct": null,
+      "final_error_cm": 4.336728848807187,
+      "final_error_sd_cm": null,
+      "time_success_s": 3.128571428571429,
+      "collision_pct": 0.0,
+      "outcomes": {
+        "timeout": 43,
+        "success": 7
+      }
+    },
+    {
+      "suite": "ood",
+      "kind": "linear_mask",
+      "demos": 350,
+      "n_cases": 50,
+      "runs": 1,
+      "total_trials": 50,
+      "success_pct": 26.0,
+      "success_by_seed_pct": [
+        26.0
+      ],
+      "success_sd_pct": null,
+      "final_error_cm": 9.442020053628548,
+      "final_error_sd_cm": null,
+      "time_success_s": 3.334615384615385,
+      "collision_pct": 0.0,
+      "outcomes": {
+        "timeout": 37,
+        "success": 13
+      }
+    },
+    {
+      "suite": "ood",
+      "kind": "mlp",
+      "demos": 50,
+      "n_cases": 50,
+      "runs": 5,
+      "total_trials": 250,
+      "success_pct": 46.4,
+      "success_by_seed_pct": [
+        74.0,
+        36.0,
+        32.0,
+        56.00000000000001,
+        34.0
+      ],
+      "success_sd_pct": 18.18790807102345,
+      "final_error_cm": 2.625027084913012,
+      "final_error_sd_cm": 0.6634081393154077,
+      "time_success_s": 2.8445735388750095,
+      "collision_pct": 0.0,
+      "outcomes": {
+        "success": 116,
+        "timeout": 134
+      }
+    },
+    {
+      "suite": "ood",
+      "kind": "mlp",
+      "demos": 150,
+      "n_cases": 50,
+      "runs": 5,
+      "total_trials": 250,
+      "success_pct": 80.4,
+      "success_by_seed_pct": [
+        86.0,
+        92.0,
+        62.0,
+        84.0,
+        78.0
+      ],
+      "success_sd_pct": 11.436782764396638,
+      "final_error_cm": 1.5114268099001076,
+      "final_error_sd_cm": 0.3056603173445151,
+      "time_success_s": 2.52361955813846,
+      "collision_pct": 0.0,
+      "outcomes": {
+        "success": 201,
+        "timeout": 49
+      }
+    },
+    {
+      "suite": "ood",
+      "kind": "mlp",
+      "demos": 350,
+      "n_cases": 50,
+      "runs": 5,
+      "total_trials": 250,
+      "success_pct": 94.8,
+      "success_by_seed_pct": [
+        94.0,
+        96.0,
+        92.0,
+        98.0,
+        94.0
+      ],
+      "success_sd_pct": 2.280350850198276,
+      "final_error_cm": 1.0969994955858349,
+      "final_error_sd_cm": 0.13139357831941895,
+      "time_success_s": 2.3745382873315837,
+      "collision_pct": 0.0,
+      "outcomes": {
+        "success": 237,
+        "timeout": 13
+      }
+    },
+    {
+      "suite": "ood",
+      "kind": "raw_mlp",
+      "demos": 350,
+      "n_cases": 50,
+      "runs": 5,
+      "total_trials": 250,
+      "success_pct": 0.0,
+      "success_by_seed_pct": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "success_sd_pct": 0.0,
+      "final_error_cm": 52.34880576643491,
+      "final_error_sd_cm": 8.649510695964931,
+      "time_success_s": null,
+      "collision_pct": 47.2,
+      "outcomes": {
+        "collision": 118,
+        "joint_limit": 118,
+        "timeout": 14
+      }
+    }
+  ],
+  "total_trials": 3450
+}

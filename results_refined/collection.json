@@ -1,0 +1,44 @@
+{
+  "simulator": "PyBullet 3.2.7 (DIRECT, Bullet physics)",
+  "data_seed": 64219,
+  "episodes": {
+    "train": 350,
+    "val": 75,
+    "test": 75
+  },
+  "steps": 19874,
+  "expert_rejections": {
+    "train": {},
+    "val": {},
+    "test": {}
+  },
+  "suite_start_rejections": {
+    "validation": 0,
+    "main": 0,
+    "ood": 0
+  },
+  "main_box_m": [
+    [
+      0.36,
+      -0.21,
+      0.32
+    ],
+    [
+      0.62,
+      0.2,
+      0.63
+    ]
+  ],
+  "ood_box_m": [
+    [
+      0.36,
+      0.22,
+      0.32
+    ],
+    [
+      0.57,
+      0.33,
+      0.59
+    ]
+  ]
+}

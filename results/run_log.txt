@@ -1,0 +1,44 @@
+train: 50/350 demonstrations accepted; rejected={}
+train: 100/350 demonstrations accepted; rejected={}
+train: 150/350 demonstrations accepted; rejected={}
+train: 200/350 demonstrations accepted; rejected={}
+train: 250/350 demonstrations accepted; rejected={}
+train: 300/350 demonstrations accepted; rejected={}
+train: 350/350 demonstrations accepted; rejected={}
+val: 50/75 demonstrations accepted; rejected={}
+val: 75/75 demonstrations accepted; rejected={}
+test: 50/75 demonstrations accepted; rejected={}
+test: 75/75 demonstrations accepted; rejected={}
+mlp_50_642: epoch 40, validation 0/12, 6.2 s
+mlp_50_643: epoch 60, validation 0/12, 3.6 s
+mlp_50_644: epoch 30, validation 0/12, 4.0 s
+mlp_50_645: epoch 20, validation 0/12, 3.7 s
+mlp_50_646: epoch 20, validation 0/12, 3.9 s
+mlp_150_642: epoch 10, validation 0/12, 2.3 s
+mlp_150_643: epoch 30, validation 0/12, 6.0 s
+mlp_150_644: epoch 40, validation 0/12, 6.7 s
+mlp_150_645: epoch 10, validation 0/12, 3.2 s
+mlp_150_646: epoch 50, validation 0/12, 7.7 s
+mlp_350_642: epoch 30, validation 0/12, 7.3 s
+mlp_350_643: epoch 20, validation 0/12, 6.5 s
+mlp_350_644: epoch 20, validation 0/12, 6.1 s
+mlp_350_645: epoch 50, validation 0/12, 6.6 s
+mlp_350_646: epoch 50, validation 0/12, 7.6 s
+expert: main 100/100, ood 50/50 (6.8 s)
+linear: main 47/100, ood 6/50 (11.5 s)
+mlp_50_642: main 0/100, ood 0/50 (8.1 s)
+mlp_50_643: main 0/100, ood 0/50 (6.1 s)
+mlp_50_644: main 0/100, ood 0/50 (7.0 s)
+mlp_50_645: main 0/100, ood 0/50 (11.8 s)
+mlp_50_646: main 0/100, ood 0/50 (10.3 s)
+mlp_150_642: main 0/100, ood 0/50 (5.3 s)
+mlp_150_643: main 0/100, ood 0/50 (7.8 s)
+mlp_150_644: main 0/100, ood 0/50 (5.9 s)
+mlp_150_645: main 0/100, ood 0/50 (6.6 s)
+mlp_150_646: main 0/100, ood 0/50 (5.9 s)
+mlp_350_642: main 0/100, ood 0/50 (8.6 s)
+mlp_350_643: main 0/100, ood 0/50 (13.7 s)
+mlp_350_644: main 0/100, ood 0/50 (12.0 s)
+mlp_350_645: main 0/100, ood 0/50 (6.5 s)
+mlp_350_646: main 0/100, ood 0/50 (5.1 s)
+all finished in 244.5 s: /workspace/scratch/89cc00a3b86a/output/panda_reaching/results

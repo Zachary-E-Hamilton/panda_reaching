@@ -1,0 +1,33 @@
+{
+  "open_reach": {
+    "trials": 100,
+    "successes": 100,
+    "collisions": 0,
+    "timeouts": 0,
+    "joint_limits": 0,
+    "median_success_s": 1.85
+  },
+  "blocked_reach": {
+    "trials": 100,
+    "successes": 0,
+    "collisions": 100,
+    "timeouts": 0,
+    "joint_limits": 0,
+    "median_success_s": null
+  },
+  "learned_detour": {
+    "trials": 100,
+    "successes": 98,
+    "collisions": 2,
+    "timeouts": 0,
+    "joint_limits": 0,
+    "median_success_s": 2.45
+  },
+  "training": {
+    "accepted": 120,
+    "attempted": 126,
+    "train_seed": 81234,
+    "test_seed": 91823,
+    "motor": "results_refined/models/mlp_350_642.npz"
+  }
+}

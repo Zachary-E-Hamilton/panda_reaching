@@ -1,0 +1,20 @@
+[workspace]
+name = "panda-reaching"
+channels = ["conda-forge"]
+platforms = ["linux-64"]
+
+[dependencies]
+python = "3.11.*"
+gz-sim8-python = "8.10.*"
+gz-sim8 = "8.10.*"
+gz-math7-python = "7.*"
+pybind11 = "3.0.*"
+pkg-config = ">=0.29"
+pip = ">=24"
+
+[tasks]
+build-contacts = "python native/build_contacts.py"
+smoke = "python -m unittest discover -s tests -v"
+experiment = "python -m reach.experiment"
+plots = "python -m reach.plots"
+demo = "python -m reach.demo"

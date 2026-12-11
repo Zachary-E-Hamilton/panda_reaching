@@ -1,0 +1,43 @@
+pybullet build time: Jan 29 2025 23:17:20
+Fresh main suite: 100 cases, 0 invalid starts
+Fresh ood suite: 50 cases, 0 invalid starts
+mlp_50_642: epoch 40, validation 9/12, 6.4 s
+mlp_50_643: epoch 40, validation 10/12, 4.4 s
+mlp_50_644: epoch 60, validation 6/12, 6.1 s
+mlp_50_645: epoch 30, validation 9/12, 4.5 s
+mlp_50_646: epoch 60, validation 8/12, 5.1 s
+mlp_150_642: epoch 40, validation 12/12, 4.4 s
+mlp_150_643: epoch 20, validation 12/12, 2.8 s
+mlp_150_644: epoch 20, validation 12/12, 3.3 s
+mlp_150_645: epoch 20, validation 12/12, 3.2 s
+mlp_150_646: epoch 40, validation 12/12, 5.6 s
+mlp_350_642: epoch 30, validation 12/12, 9.8 s
+mlp_350_643: epoch 10, validation 12/12, 6.2 s
+mlp_350_644: epoch 60, validation 12/12, 7.9 s
+mlp_350_645: epoch 30, validation 12/12, 5.6 s
+mlp_350_646: epoch 20, validation 12/12, 5.5 s
+Frozen all checkpoints and the independent test cases.
+expert: main 100/100, ood 50/50 (8.8 s)
+linear: main 41/100, ood 7/50 (10.4 s)
+linear_mask: main 23/100, ood 13/50 (15.3 s)
+mlp_50_642: main 73/100, ood 37/50 (8.2 s)
+mlp_50_643: main 61/100, ood 18/50 (9.2 s)
+mlp_50_644: main 66/100, ood 16/50 (9.5 s)
+mlp_50_645: main 68/100, ood 28/50 (8.7 s)
+mlp_50_646: main 55/100, ood 17/50 (9.9 s)
+mlp_150_642: main 97/100, ood 43/50 (6.7 s)
+mlp_150_643: main 90/100, ood 46/50 (7.6 s)
+mlp_150_644: main 97/100, ood 31/50 (7.0 s)
+mlp_150_645: main 97/100, ood 42/50 (7.2 s)
+mlp_150_646: main 98/100, ood 39/50 (6.0 s)
+mlp_350_642: main 99/100, ood 47/50 (5.8 s)
+mlp_350_643: main 99/100, ood 48/50 (5.5 s)
+mlp_350_644: main 100/100, ood 46/50 (5.3 s)
+mlp_350_645: main 100/100, ood 49/50 (5.3 s)
+mlp_350_646: main 99/100, ood 47/50 (5.8 s)
+raw_mlp_350_642: main 0/100, ood 0/50 (9.5 s)
+raw_mlp_350_643: main 0/100, ood 0/50 (14.5 s)
+raw_mlp_350_644: main 0/100, ood 0/50 (9.1 s)
+raw_mlp_350_645: main 0/100, ood 0/50 (5.9 s)
+raw_mlp_350_646: main 0/100, ood 0/50 (5.8 s)
+all finished: /workspace/scratch/89cc00a3b86a/output/panda_reaching/results_refined

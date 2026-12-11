@@ -1,0 +1,6 @@
+Verified split sizes, action labels, and limits: 500 episodes / 19874 steps.
+Verified both test suites are disjoint from demonstrations and prior cases.
+Verified frozen model hashes and training-only normalization.
+results: 2550 matched rollout rows, replay traces agree with logs.
+results_refined: 3450 matched rollout rows, replay traces agree with logs.
+Audit passed across 6000 saved rollouts.

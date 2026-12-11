@@ -1,0 +1,5 @@
+numpy==2.2.6
+pybullet==3.2.7
+matplotlib==3.10.3
+pillow>=11,<14
+reportlab==4.4.9

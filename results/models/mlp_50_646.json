@@ -1,0 +1,37 @@
+{
+  "selected_epoch": 20,
+  "history": [
+    {
+      "epoch": 10,
+      "train_mse": 0.0025821387734339765,
+      "val_mse": 0.003517906181514263,
+      "val_successes": 0,
+      "val_trials": 12,
+      "val_error_m": 0.9690824537884798
+    },
+    {
+      "epoch": 20,
+      "train_mse": 0.0013552548057525256,
+      "val_mse": 0.0022915967274457216,
+      "val_successes": 0,
+      "val_trials": 12,
+      "val_error_m": 0.9637603902380905
+    },
+    {
+      "epoch": 30,
+      "train_mse": 0.0009920673250578991,
+      "val_mse": 0.001968790777027607,
+      "val_successes": 0,
+      "val_trials": 12,
+      "val_error_m": 1.0597849778669248
+    },
+    {
+      "epoch": 40,
+      "train_mse": 0.0007595666712086952,
+      "val_mse": 0.0018335921922698617,
+      "val_successes": 0,
+      "val_trials": 12,
+      "val_error_m": 1.06322728385645
+    }
+  ]
+}

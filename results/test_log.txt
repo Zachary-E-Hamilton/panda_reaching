@@ -1,0 +1,13 @@
+test_contact_beats_success_at_same_step (test_reach.HoldTests.test_contact_beats_success_at_same_step) ... ok
+test_hold_requires_half_a_second_after_entering (test_reach.HoldTests.test_hold_requires_half_a_second_after_entering) ... ok
+test_action_dimensions_and_speed (test_reach.KinematicsTests.test_action_dimensions_and_speed) ... ok
+test_analytic_jacobian (test_reach.KinematicsTests.test_analytic_jacobian) ... ok
+pybullet build time: Jan 29 2025 23:17:20
+test_expert_reaches_and_reset_repeats (test_reach.PhysicsTests.test_expert_reaches_and_reset_repeats) ... ok
+test_physics_contact_in_folded_configurations (test_reach.PhysicsTests.test_physics_contact_in_folded_configurations) ... ok
+test_reset_and_velocity_actuation (test_reach.PhysicsTests.test_reset_and_velocity_actuation) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.866s
+
+OK

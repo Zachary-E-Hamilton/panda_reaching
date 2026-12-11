@@ -1,0 +1,7 @@
+{
+  "engine": "PyBullet 3.2.7 (DIRECT, Bullet physics)",
+  "python": "3.11.18",
+  "numpy": "2.2.6",
+  "torch": "2.7.1+cpu",
+  "measured_physics_step_s": 0.004166666666666667
+}

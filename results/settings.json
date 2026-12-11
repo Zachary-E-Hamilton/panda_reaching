@@ -1,0 +1,36 @@
+{
+  "configuration": {
+    "episodes": [
+      350,
+      75,
+      75
+    ],
+    "suites": [
+      12,
+      100,
+      50
+    ],
+    "sizes": [
+      50,
+      150,
+      350
+    ],
+    "seeds": [
+      642,
+      643,
+      644,
+      645,
+      646
+    ],
+    "epochs": 60,
+    "check_every": 10
+  },
+  "quick": false,
+  "backend": "bullet",
+  "physics_hz": 240,
+  "policy_hz": 20,
+  "velocity_cap_rad_s": 0.5,
+  "radius_m": 0.02,
+  "dwell_s": 0.5,
+  "model_urdf_sha256": "9c27cf846302e26a1d3a44ccfd4dd2dbba89cccc9f17b96b6bd1f8bceedd1ff0"
+}
